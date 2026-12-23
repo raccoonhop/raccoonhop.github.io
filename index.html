@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Raccoon Hop: One More Bite</title>
+<meta name="description" content="A hungry raccoon, a wobbly tower of food and one very determined dog. A free hopping game, coming soon to iPhone.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://raccoonhop.github.io/">
+<meta property="og:title" content="Raccoon Hop: One More Bite">
+<meta property="og:description" content="A hungry raccoon, a wobbly tower of food and one very determined dog. Coming soon to iPhone.">
+<meta property="og:image" content="https://raccoonhop.github.io/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#73bd59">
+<link rel="icon" href="img/icon-180.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preload" href="LilitaOne.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#crew">Skip the street</a>
+
+<main>
+<section class="stage" aria-label="How the game works">
+  <div class="view">
+    <canvas aria-hidden="true"></canvas>
+    <div class="hero">
+      <h1><img src="img/logo.webp" width="820" height="884" alt="Raccoon Hop: One More Bite"></h1>
+      <p class="outlined">A hungry raccoon, a wobbly tower of food and one very determined dog.</p>
+      <span class="soon">Coming soon to iPhone</span>
+    </div>
+    <p class="hint outlined" aria-hidden="true">Scroll to hop</p>
+
+    <article class="sign" data-from="3" data-to="8">
+      <h2>Hop across town</h2>
+      <p>Tap to hop, swipe to step aside. The drivers on this page are polite. The ones in the game are not.</p>
+    </article>
+    <article class="sign" data-from="12" data-to="17">
+      <h2>Carry dinner on your head</h2>
+      <p>Pizza on a donut on a burger. Every snack goes on the pile, and every hop makes it wobble a bit more.</p>
+    </article>
+    <article class="sign" data-from="21" data-to="29">
+      <h2>Go for one more bite</h2>
+      <p>You could have tossed it all in that dumpster. Skip it and your next stash counts double, if the dog doesn’t get you first.</p>
+    </article>
+    <article class="sign" data-from="33" data-to="99">
+      <h2>Stash it</h2>
+      <p>One snack is worth 1 point. Nine at once are worth 45. You skipped a dumpster on the way, so make that 90.</p>
+    </article>
+  </div>
+</section>
+
+<section class="crew" id="crew">
+  <div class="wrap">
+    <h2>Fifteen raccoons, one bad habit</h2>
+    <p>Save up food to unlock the ninja, the robot and the golden one. Eight more only come out of the mystery can, and Rainbow shows up just 1 time in 20.</p>
+  </div>
+  <div class="road"><ul class="parade"></ul></div>
+  <div class="wrap">
+    <h3>Then dress for the job</h3>
+    <ul class="gear">
+      <li><img src="img/glove.webp" alt="" loading="lazy"><b>Grip Gloves</b> keep the tower steady</li>
+      <li><img src="img/shoe.webp" alt="" loading="lazy"><b>Speedy Shoes</b> make you hop faster</li>
+      <li><img src="img/magnet.webp" alt="" loading="lazy"><b>Food Magnet</b> pulls in nearby snacks</li>
+      <li><img src="img/spring.webp" alt="" loading="lazy"><b>Spring Boots</b> leap over obstacles</li>
+    </ul>
+  </div>
+</section>
+
+<section class="daily">
+  <div class="wrap">
+    <div class="can">
+      <button type="button" aria-label="Open the gift">
+        <img class="shut" src="img/icon_gift.webp" alt="">
+        <img class="open" src="img/icon_gift_open.webp" alt="">
+      </button>
+      <p class="outlined" aria-live="polite">Tap to open</p>
+    </div>
+    <div>
+      <h2>A gift in the trash every day</h2>
+      <dl>
+        <dt>Daily street</dt><dd>Everyone gets the same street and three tries. Tomorrow it’s a new one.</dd>
+        <dt>Leaderboards</dt><dd>Compare your best score and farthest row on Game Center.</dd>
+        <dt>Yours to play</dt><dd>No ads, no purchases, no account. It works offline too.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="scene" aria-hidden="true">
+    <img src="img/raccoon_cheer.webp" alt="" class="happy" loading="lazy">
+    <img src="img/dumpster.webp" alt="" class="den" loading="lazy">
+    <img src="img/dog_eat.webp" alt="" class="dog" loading="lazy">
+  </div>
+  <p class="big">Just one more bite?</p>
+  <span class="soon">Coming soon to iPhone</span>
+  <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
