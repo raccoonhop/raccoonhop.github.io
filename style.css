@@ -101,6 +101,8 @@ nav { margin-top: 64px; display: flex; justify-content: center; gap: 32px; }
 .doc h1 { font: 400 clamp(36px, 7vw, 56px)/1.05 var(--title); margin-bottom: 20px; }
 .doc h2 { font-size: 27px; color: var(--gold); margin: 38px 0 8px; }
 .doc p { margin-bottom: 14px; }
+.doc pre { white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; font-size: 15px; line-height: 1.5; opacity: .85; }
+.doc ul { padding-left: 20px; }
 
 @media (max-width: 899px) {
   .js .hero { top: 78px; translate: none; left: 24px; right: 24px; width: auto; text-align: center; }
